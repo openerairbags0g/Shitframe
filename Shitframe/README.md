@@ -7,7 +7,7 @@
 <p align="center">A 30 FPS PlayStation 5 stream, reconstructed into a smoother 60 FPS desktop presentation.</p>
 
 <p align="center">
-  <a href="https://github.com/openerairbags0g/document-release/releases/latest">Download test release</a> ·
+  <a href="https://github.com/openerairbags0g/Shitframe/releases/latest">Download test release</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
@@ -51,7 +51,7 @@ Windows presentation 60 FPS
 
 ## Quick start
 
-1. Download `ShitframeMotion60.exe` from the [latest test release](https://github.com/openerairbags0g/document-release/releases/latest).
+1. Download `Shitframe.exe` from the [latest test release](https://github.com/openerairbags0g/Shitframe/releases/latest).
 2. Start Shitframe and open the **Remote Play** panel.
 3. Sign in with the PlayStation account used by your PS5.
 4. Select the console and GTA VI.
