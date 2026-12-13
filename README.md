@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/openerairbags0g/Shitframe/releases/download/shitframe-v1.0.0-test/hero.svg" alt="Shitframe — 30 FPS on PS5, reconstructed to 60 FPS on Windows" width="100%">
+  <img src="https://raw.githubusercontent.com/openerairbags0g/Shitframe/assets/hero.svg" alt="Shitframe — 30 FPS on PS5, reconstructed to 60 FPS on Windows" width="100%">
 </p>
 
 <h1 align="center">Shitframe</h1>
