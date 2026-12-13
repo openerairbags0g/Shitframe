@@ -29,6 +29,10 @@ GTA VI became the natural stress test — fast camera movement, dense scenes and
 
 **Source FPS is not Presented FPS.** Shitframe does not change the console's internal renderer or claim that the PS5 suddenly renders 60 native frames.
 
+## Cloud-powered reconstruction
+
+On weaker PCs, Shitframe can use **cloud GPU hardware** for intermediate-frame generation. The heavy reconstruction workload runs in the cloud instead of overloading the local CPU or GPU, while the Windows client handles streaming, frame pacing and display. A stable internet connection is recommended for the cloud mode.
+
 ## No capture card
 
 There is no HDMI chain and no capture hardware in this design. The game is rendered by the PlayStation 5 and delivered through the remote session; Shitframe handles reconstruction, pacing and presentation on Windows.
